@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>C-Team | Lucas Calixto — Personal Trainer</title>
+  <meta name="description" content="Personal trainer e atleta campeão de Classic Physique. Consultoria personalizada, acompanhamento e resultados reais. Junte-se ao C-Team.">
+  <meta property="og:title" content="C-Team | Lucas Calixto — Personal Trainer">
+  <meta property="og:description" content="Treine com quem vive o que ensina. Consultoria personalizada e acompanhamento de verdade.">
+  <meta property="og:image" content="assets/images/rosto.jpeg">
+  <meta property="og:type" content="website">
+  <link rel="preload" as="image" href="assets/images/atleta.jpeg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@400;700&family=Inter:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+  <!-- HEADER -->
+  <header class="header" id="header">
+    <div class="container header__inner">
+      <a href="#hero" class="header__logo">C-TEAM</a>
+      <button class="header__menu-btn" id="menuBtn" aria-label="Abrir menu">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+      <nav class="header__nav" id="nav">
+        <a href="#sobre" class="header__link">Sobre</a>
+        <a href="#autoridade" class="header__link">Por que eu</a>
+        <a href="#servicos" class="header__link">Serviços</a>
+        <a href="#cta" class="header__link">Contato</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- HERO -->
+  <section class="hero" id="hero">
+    <div class="container hero__content">
+      <span class="hero__badge">Campeão Classic Physique — MuscleContest</span>
+      <h1 class="hero__title">TREINE COM QUEM VIVE O QUE ENSINA</h1>
+      <p class="hero__subtitle">Alta performance, estética e resultado com acompanhamento de verdade.</p>
+      <a href="https://wa.me/5567996652728?text=Ol%C3%A1%2C%20quero%20saber%20mais%20sobre%20a%20consultoria!" class="btn btn--primary" target="_blank" rel="noopener">COMECE SUA TRANSFORMAÇÃO</a>
+    </div>
+    <div class="hero__scroll-hint" aria-hidden="true">
+      <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+        <path d="M7 13l5 5 5-5M7 6l5 5 5-5"/>
+      </svg>
+    </div>
+  </section>
+
+  <!-- SOBRE -->
+  <section class="sobre" id="sobre">
+    <div class="container sobre__inner">
+      <div class="sobre__image reveal-left">
+        <img src="assets/images/rosto.jpeg" alt="Lucas Calixto — Personal Trainer" loading="lazy">
+      </div>
+      <div class="sobre__text reveal">
+        <span class="section-label">QUEM SOU EU</span>
+        <h2 class="section-title">Lucas Calixto</h2>
+        <p>Sou personal trainer e atleta de fisiculturismo. Minha trajetória no esporte e no treinamento me levou a conquistar o título de campeão na categoria Classic Physique pela MuscleContest.</p>
+        <p>Hoje, meu objetivo é usar toda essa vivência para ajudar outras pessoas a conquistarem evolução real, com um plano estruturado, acompanhamento próximo e foco em resultado.</p>
+        <blockquote class="sobre__quote">
+          "Resultado não vem do acaso. Vem do método."
+        </blockquote>
+      </div>
+    </div>
+  </section>
+
+  <!-- AUTORIDADE -->
+  <section class="autoridade" id="autoridade">
+    <div class="container">
+      <span class="section-label">DIFERENCIAIS</span>
+      <h2 class="section-title reveal">POR QUE TREINAR COMIGO?</h2>
+      <div class="autoridade__grid">
+        <div class="card reveal" style="transition-delay: 0.1s">
+          <div class="card__icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" width="40" height="40">
+              <path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/>
+            </svg>
+          </div>
+          <h3 class="card__title">Experiência Comprovada</h3>
+          <p class="card__text">Campeão de Classic Physique com vivência real no esporte. Prática, técnica e consistência aplicadas no dia a dia.</p>
+        </div>
+        <div class="card reveal" style="transition-delay: 0.2s">
+          <div class="card__icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" width="40" height="40">
+              <circle cx="12" cy="12" r="10"/><circle cx="12" cy="12" r="6"/><circle cx="12" cy="12" r="2"/>
+            </svg>
+          </div>
+          <h3 class="card__title">Método Individualizado</h3>
+          <p class="card__text">Nada de soluções genéricas. Cada plano é construído para o seu objetivo, seu corpo e sua rotina.</p>
+        </div>
+        <div class="card reveal" style="transition-delay: 0.3s">
+          <div class="card__icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" width="40" height="40">
+              <polyline points="23 6 13.5 15.5 8.5 10.5 1 18"/><polyline points="17 6 23 6 23 12"/>
+            </svg>
+          </div>
+          <h3 class="card__title">Resultados Reais</h3>
+          <p class="card__text">Foco em evolução real com acompanhamento próximo. Direção, estratégia e resultado — sem atalhos.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SERVICOS -->
+  <section class="servicos" id="servicos">
+    <div class="container">
+      <span class="section-label">SERVIÇOS</span>
+      <h2 class="section-title reveal">COMO POSSO TE AJUDAR</h2>
+      <div class="servicos__grid">
+        <div class="service-card reveal" style="transition-delay: 0.1s">
+          <div class="service-card__icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" width="36" height="36">
+              <rect x="2" y="3" width="20" height="14" rx="2"/><line x1="8" y1="21" x2="16" y2="21"/><line x1="12" y1="17" x2="12" y2="21"/>
+            </svg>
+          </div>
+          <h3 class="service-card__title">Consultoria Online</h3>
+          <p class="service-card__text">Treinos personalizados, ajustes estratégicos e acompanhamento para você evoluir com direção.</p>
+          <a href="https://wa.me/5567996652728?text=Ol%C3%A1%2C%20quero%20saber%20mais%20sobre%20a%20consultoria%20online!" class="btn btn--outline" target="_blank" rel="noopener">Saiba mais</a>
+        </div>
+        <div class="service-card reveal" style="transition-delay: 0.2s">
+          <div class="service-card__icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" width="36" height="36">
+              <path d="M18 8A6 6 0 0 0 6 8c0 7-3 9-3 9h18s-3-2-3-9"/><path d="M13.73 21a2 2 0 0 1-3.46 0"/>
+            </svg>
+          </div>
+          <h3 class="service-card__title">Personal Trainer</h3>
+          <p class="service-card__text">Atendimento individual com foco em execução, performance e resultado.</p>
+          <a href="https://wa.me/5567996652728?text=Ol%C3%A1%2C%20quero%20saber%20mais%20sobre%20personal%20trainer!" class="btn btn--outline" target="_blank" rel="noopener">Saiba mais</a>
+        </div>
+        <div class="service-card reveal" style="transition-delay: 0.3s">
+          <div class="service-card__icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" width="36" height="36">
+              <path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/>
+            </svg>
+          </div>
+          <h3 class="service-card__title">Acompanhamento Físico</h3>
+          <p class="service-card__text">Estratégia para ganho de massa, melhora de composição corporal, condicionamento e estética.</p>
+          <a href="https://wa.me/5567996652728?text=Ol%C3%A1%2C%20quero%20saber%20mais%20sobre%20acompanhamento%20f%C3%ADsico!" class="btn btn--outline" target="_blank" rel="noopener">Saiba mais</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA FINAL -->
+  <section class="cta" id="cta">
+    <div class="container cta__inner">
+      <h2 class="cta__title reveal">JUNTE-SE AO C-TEAM</h2>
+      <p class="cta__subtitle reveal">Dê o primeiro passo para a sua transformação. Seu próximo nível exige mais do que motivação — exige método.</p>
+      <div class="cta__buttons reveal">
+        <a href="https://wa.me/5567996652728?text=Ol%C3%A1%2C%20quero%20come%C3%A7ar%20minha%20transforma%C3%A7%C3%A3o!" class="btn btn--primary btn--large" target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24" fill="currentColor" width="20" height="20"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+          FALE COMIGO NO WHATSAPP
+        </a>
+        <a href="https://instagram.com/luccascalixtro" class="btn btn--outline btn--large" target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" width="20" height="20"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="5"/><circle cx="17.5" cy="6.5" r="1.5" fill="currentColor" stroke="none"/></svg>
+          SIGA NO INSTAGRAM
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container footer__inner">
+      <span class="footer__brand">C-TEAM</span>
+      <p class="footer__copy">&copy; 2025 C-Team — Lucas Calixto. Todos os direitos reservados.</p>
+      <div class="footer__social">
+        <a href="https://wa.me/5567996652728" target="_blank" rel="noopener" aria-label="WhatsApp">
+          <svg viewBox="0 0 24 24" fill="currentColor" width="20" height="20"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+        </a>
+        <a href="https://instagram.com/luccascalixtro" target="_blank" rel="noopener" aria-label="Instagram">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" width="20" height="20"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="5"/><circle cx="17.5" cy="6.5" r="1.5" fill="currentColor" stroke="none"/></svg>
+        </a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js" defer></script>
+</body>
+</html>
